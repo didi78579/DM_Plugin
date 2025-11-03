@@ -1,0 +1,4 @@
+name: DM_Plugin
+version: '1.0-SNAPSHOT'
+main: cjs.DM_Plugin.DM_Plugin
+api-version: '1.20'
